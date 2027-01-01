@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#24152f">
+    <title>Mi año contigo 💜</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <main class="app">
+
+        <header class="topbar">
+            <span class="brand">K <span>♥</span> J</span>
+            <span class="small-label">UN PEQUEÑO RECUERDO</span>
+        </header>
+
+        <section class="viewer" id="viewer">
+
+            <button class="side-arrow left" id="prevBtn" aria-label="Pantalla anterior">
+                ‹
+            </button>
+
+            <article class="card" id="card">
+                <div class="content" id="content"></div>
+            </article>
+
+            <button class="side-arrow right" id="nextBtn" aria-label="Pantalla siguiente">
+                ›
+            </button>
+
+        </section>
+
+        <footer class="player">
+
+            <div class="player-info">
+                <div>
+                    <span class="player-caption">RECUERDOS</span>
+                    <div class="page-number">
+                        <span id="current">01</span>
+                        <span class="slash">/</span>
+                        <span id="total">09</span>
+                    </div>
+                </div>
+
+                <div class="timer-box">
+                    <span class="player-caption">TEMPORIZADOR</span>
+                    <div id="timer">TOCA LA CARTA</div>
+                </div>
+            </div>
+
+            <div class="segments" id="segments"></div>
+
+            <div class="player-controls">
+                <button id="restart" class="control-button">
+                    ↺ Reiniciar
+                </button>
+
+                <button id="play" class="control-button">
+                    Ⅱ Pausar
+                </button>
+
+                <button id="speed" class="control-button">
+                    ◷ 8 s
+                </button>
+
+                <button id="musicBtn" class="control-button" type="button" aria-pressed="false">
+                    ♫ Activar música
+                </button>
+            </div>
+
+        </footer>
+
+        <div class="footer-note">
+            HECHO CON MUCHO CARIÑO ♥
+        </div>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+PROYECTO DE LA CARTA
+
+1. Reemplaza tus archivos index.html, styles.css y script.js por los incluidos aquí.
+2. Copia tu archivo MP3 a esta misma carpeta, al mismo nivel que index.html.
+3. El nombre debe ser exactamente:
+   LNGSHOT - Never Let Go (Sub Español).mp3
+4. Conserva también tu carpeta img con ft2.jpeg, ft3.jpeg, ft6.jpeg y ft7.jpeg.
+5. Abre index.html para probarlo. Para GitHub Pages, sube todos esos archivos y carpetas al repositorio.
+
+La música intenta comenzar cuando se abre la carta. Si el navegador la bloquea, toca “♫ Activar música”.
